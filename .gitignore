@@ -1,0 +1,11 @@
+build/
+.android/
+.ios/
+.gradle/
+.pub-cache/
+.pub/
+*.log
+*.lock
+*.tmp
+*.swp
+*.DS_Store
